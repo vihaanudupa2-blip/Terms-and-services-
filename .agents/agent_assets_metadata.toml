@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "vAzKOAjjOKXtBKB-Z0e9a"
+uri = "file://attached_assets/terms.html"
+type = "unspecified"
+title = "Terms of Service — SentinelBot"
